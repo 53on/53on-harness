@@ -4,11 +4,11 @@
 
 ## Download
 
-[53on-setup.exe](https://github.com/53on/53on-harness/releases/download/v1.0.101/53on-setup.exe), version 1.0.101, signed. It installs per user, without administrator rights; Windows Settings > Apps removes it.
+[53on-setup.exe](https://github.com/53on/53on-harness/releases/latest/download/53on-setup.exe), the latest version, signed. It installs per user, without administrator rights; Windows Settings > Apps removes it.
 
 ## Updates
 
-This is the version submitted to winget, under Microsoft's review. 53ON updates itself from 53on.com: when a new version is out it asks you first, and an update whose signature or hash does not match is refused.
+53ON updates itself from 53on.com: when a new version is out it asks you first, and an update whose signature or hash does not match is refused. Version 1.0.101 is the one submitted to winget, under Microsoft's review.
 
 ## Links
 
