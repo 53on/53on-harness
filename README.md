@@ -8,7 +8,7 @@
 
 ## Updates
 
-53ON updates itself from 53on.com: when a new version is out it asks you first, and an update whose signature or hash does not match is refused. Version 1.0.101 is the one submitted to winget, under Microsoft's review.
+53ON updates itself from 53on.com: when a new version is out it asks you first, and an update whose signature or hash does not match is refused. It is also in winget: `winget install 53ON.Harness`.
 
 ## Links
 
