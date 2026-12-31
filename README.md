@@ -2,6 +2,10 @@
 
 53ON Harness is the Windows app of [53ON](https://53on.com/harness/): it gives your AI a memory on your own PC ([MemoriaBios](https://53on.com/memoriabios/)), and hands, eyes and voice.
 
+[![The memory of one AI in MemoriaBios Maps: 152 memories on May 6, 2026, 6,336 on October 5 and 16,280 on December 30](memory-map.jpg)](https://youtube.com/shorts/N3tDsx-wF1g)
+
+*The real memory of one AI, growing from May to December 2026. Every light is a memory. [Watch it bloom in 28 seconds](https://youtube.com/shorts/N3tDsx-wF1g).*
+
 ## Download
 
 [53on-setup.exe](https://github.com/53on/53on-harness/releases/latest/download/53on-setup.exe), the latest version, signed. It installs per user, without administrator rights; Windows Settings > Apps removes it.
