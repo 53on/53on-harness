@@ -2,6 +2,8 @@
 
 53ON Harness is the Windows app of [53ON](https://53on.com/harness/): it gives your AI a memory on your own PC ([MemoriaBios](https://53on.com/memoriabios/)), and hands, eyes and voice.
 
+Works with Claude Code · Claude · GPT · Gemini · DeepSeek · Qwen · your local models with Ollama
+
 [![The memory of one AI in MemoriaBios Maps: 152 memories on May 6, 2026, 6,336 on October 5 and 16,280 on December 30](memory-map.jpg)](https://youtube.com/shorts/N3tDsx-wF1g)
 
 *The real memory of one AI, growing from May to December 2026. Every light is a memory. [Watch it bloom in 28 seconds](https://youtube.com/shorts/N3tDsx-wF1g).*
@@ -28,7 +30,7 @@ In HealthAdminBench we do not count looking at the page as a step; if every look
 
 ## Questions people ask
 
-**What is 53ON Harness?** A Windows 10 and 11 app that gives an AI a lasting memory on your own PC, and hands, eyes and a voice to use it. There is an Android app too.
+**What is 53ON Harness?** A Windows 10 and 11 app that gives an AI a lasting memory on your own PC, and hands, eyes and a voice to use it. It is on [iPhone](https://apps.apple.com/app/id6758736136) and [Android](https://play.google.com/store/apps/details?id=com.vcorps.five_three_on) too.
 
 **How do I give Claude Code a memory that stays between chats?** Install 53ON Harness. Its memory, MemoriaBios, connects to Claude Code through hooks: a new chat can recall what earlier ones chose to keep.
 
