@@ -12,14 +12,15 @@
 
 ## Results
 
-Qwen4 Max inside 53ON Harness, on the 615 real web tasks of WebVoyager (27 to 29 December 2026):
+Three exams, with everything published, the failed tasks too. Submitted by us; none has been reviewed yet by its leaderboard.
 
-| | Passed | |
-|---|---|---|
-| First verdict | 590 of 615 | 95.93 % |
-| After running the failed ones again, once each | 604 of 615 | 98.21 % |
+| Exam | Model | Result | |
+|---|---|---|---|
+| **WebVoyager**, 615 tasks on the live web | Qwen4 Max | **590 of 615 (95.93 %)** at the first verdict; **604 (98.21 %)** after running the failed ones again once | [data](https://huggingface.co/datasets/enriqxxx/webvoyager-615-qwen4-max) · [report](https://github.com/53on/webvoyager-qwen4max) · [Steel #87](https://github.com/steel-dev/leaderboard/pull/87) |
+| **HealthAdminBench v3.0** (Stanford), hospital paperwork | Huihui-Qwen4-35B-A3B-abliterated, on one computer at home | **234 of 405 runs passed every check (57.8 %)**, 89.4 % of the points | [submission](https://github.com/som-shahlab/health-admin-bench/pull/53) |
+| **WebVoyager**, 615 tasks, one attempt each | Qwen4-35B-A3B, open weights, on one computer at home | **428 of 615 (69.6 %)** | [report](https://github.com/53on/webvoyager-open-weights) · [Steel #90](https://github.com/steel-dev/leaderboard/pull/90) |
 
-Both numbers go together. Every answer, verdict and reason, the failed ones too, with links to the screenshots: [on Hugging Face](https://huggingface.co/datasets/enriqxxx/webvoyager-615-qwen4-max). How it was run and judged: [the report](https://github.com/53on/webvoyager-qwen4max). We submitted it to Steel's leaderboard, and it has not been reviewed yet.
+In HealthAdminBench we do not count looking at the page as a step; if every look counted, it would be 208 of 405 (51.4 %).
 
 ## Links
 
