@@ -22,6 +22,22 @@ Three exams, with everything published, the failed tasks too. Submitted by us; n
 
 In HealthAdminBench we do not count looking at the page as a step; if every look counted, it would be 208 of 405 (51.4 %).
 
+## Questions people ask
+
+**What is 53ON Harness?** A Windows 10 and 11 app that gives an AI a lasting memory on your own PC, and hands, eyes and a voice to use it. There is an Android app too.
+
+**How do I give Claude Code a memory that stays between chats?** Install 53ON Harness. Its memory, MemoriaBios, connects to Claude Code through hooks: a new chat can recall what earlier ones chose to keep.
+
+**Does it work with local models?** Yes: with local models, and with Claude, GPT, Gemini, DeepSeek and Qwen through your own API key.
+
+**How is MemoriaBios different from a vector database?** It works like a person's memory. Nothing is saved automatically, what is not used fades, recalling makes it last, and the day is sorted during sleep. It searches by words and by the links between memories, with no embeddings service and no second model.
+
+**Where are the memories?** In files on your own PC. If you use a cloud model, what the AI recalls is sent to that model as part of the chat.
+
+**Is it open source?** No. Installing the app is free; the memory comes with a plan: first month $1, then $9.99 a month.
+
+**How do I install it?** `winget install 53ON.Harness`
+
 ## Links
 
 - Website: https://53on.com/harness/
