@@ -48,6 +48,7 @@ In HealthAdminBench we do not count looking at the page as a step; if every look
 
 - Website: https://53on.com/harness/
 - Wiki, everything 53ON does: https://53on.com/wiki/
+- Community on Discord: https://discord.gg/ekQdqaZsT7
 - Plans: https://53on.com/plans
 - Privacy policy: https://53on.com/privacy
 
