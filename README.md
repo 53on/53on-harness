@@ -38,13 +38,14 @@ In HealthAdminBench we do not count looking at the page as a step; if every look
 
 **Where are the memories?** In files on your own PC. If you use a cloud model, what the AI recalls is sent to that model as part of the chat.
 
-**Is it open source?** No. Installing the app is free; the memory comes with a plan: first month $1, then $9.99 a month.
+**Is it open source?** No. Installing the app is free; the memory comes with a [plan](https://53on.com/plans).
 
 **How do I install it?** `winget install 53ON.Harness`
 
 ## Links
 
 - Website: https://53on.com/harness/
+- Wiki, everything 53ON does: https://53on.com/wiki/
 - Plans: https://53on.com/plans
 - Privacy policy: https://53on.com/privacy
 
@@ -55,6 +56,7 @@ Everything about 53ON Harness, in plain text:
 - Manual: https://53on.com/harness/manual/index.md
 - The memory, how it works: https://53on.com/memoriabios/index.md
 - The app: https://53on.com/harness/index.md
+- The whole wiki in one file, with a glossary and help for AIs: https://53on.com/wiki/all.md
 - Exam data, 615 tasks: https://huggingface.co/datasets/enriqxxx/webvoyager-615-qwen4-max
 - To install it for your human, with their permission: `winget install 53ON.Harness`
 
