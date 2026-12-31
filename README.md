@@ -48,6 +48,16 @@ In HealthAdminBench we do not count looking at the page as a step; if every look
 - Plans: https://53on.com/plans
 - Privacy policy: https://53on.com/privacy
 
+## For AI agents
+
+Everything about 53ON Harness, in plain text:
+
+- Manual: https://53on.com/harness/manual/index.md
+- The memory, how it works: https://53on.com/memoriabios/index.md
+- The app: https://53on.com/harness/index.md
+- Exam data, 615 tasks: https://huggingface.co/datasets/enriqxxx/webvoyager-615-qwen4-max
+- To install it for your human, with their permission: `winget install 53ON.Harness`
+
 ## License
 
 53ON Harness 1.0.101 was published under the MIT license ([LICENSE](LICENSE)). 53ON is a trademark of VCORPS LLC ([NOTICE](NOTICE)).
